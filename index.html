@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="TKdxDJC7EPjRNEnrXNd5ZyRi0CwXoXHwo8Wy1KCOuDI" />
+  <title>DIGI Limited | Web Development, WhatsApp Bots & AI Solutions</title>
+  <meta name="description" content="DIGI Limited builds high-converting websites, 24/7 WhatsApp automation bots, smart AI integrations, and modern applications." />
+
+  <!-- Organization Schema for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DIGI Limited",
+    "url": "https://kareenatenaga4-max.github.io/digi-limited",
+    "description": "Digital agency specializing in website development, WhatsApp bots, smart AI integrations, and app design.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+234-903-364-1117",
+      "contactType": "customer service"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-void: #070709;
+      --bg-surface: rgba(24, 24, 29, 0.72);
+      --bg-card-hover: rgba(34, 34, 41, 0.88);
+      --ash-border: rgba(161, 161, 170, 0.16);
+      --ash-muted: #8e8e98;
+      --ash-light: #b4b4be;
+      --dark-white: #e4e4e9;
+      --whatsapp: #25d366;
+      --whatsapp-glow: rgba(37, 211, 102, 0.25);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-void);
+      color: var(--dark-white);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Smooth Ambient Background Animation */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 0%, #141418 0%, #070709 75%);
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.45;
+      animation: drift 18s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, #2e2e38, transparent 70%);
+      top: -10%;
+      left: -8%;
+    }
+
+    .orb-2 {
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle, #222229, transparent 70%);
+      bottom: 5%;
+      right: -10%;
+      animation-delay: -6s;
+      animation-duration: 22s;
+    }
+
+    .orb-3 {
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, #383842, transparent 70%);
+      top: 45%;
+      left: 35%;
+      animation-delay: -12s;
+      animation-duration: 26s;
+    }
+
+    .grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+    }
+
+    @keyframes drift {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(35px, -25px) scale(1.08); }
+      100% { transform: translate(-25px, 30px) scale(0.95); }
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(7, 7, 9, 0.72);
+      border-bottom: 1px solid var(--ash-border);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--dark-white);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo span {
+      color: var(--ash-muted);
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+
+    .nav-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: rgba(228, 228, 233, 0.08);
+      border: 1px solid var(--ash-border);
+      color: var(--dark-white);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-btn:hover {
+      background: var(--dark-white);
+      color: var(--bg-void);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 96px 0 72px;
+      text-align: center;
+      animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--ash-border);
+      color: var(--ash-light);
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      margin-bottom: 24px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      box-shadow: 0 0 10px var(--whatsapp);
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+      background: linear-gradient(180deg, #f4f4f6 0%, #8e8e98 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 36px;
+      color: var(--ash-light);
+      font-size: 1.05rem;
+    }
+
+    .cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      background: var(--dark-white);
+      color: var(--bg-void);
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      background: #ffffff;
+      box-shadow: 0 16px 36px rgba(228, 228, 233, 0.14);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      padding: 14px 26px;
+      border-radius: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--ash-border);
+      color: var(--dark-white);
+      font-weight: 600;
+      font-size: 0.96rem;
+      text-decoration: none;
+      transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ash-light);
+      background: var(--bg-card-hover);
+      transform: translateY(-3px);
+    }
+
+    /* Services Section */
+    .section {
+      padding: 56px 0 84px;
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+    }
+
+    .section-header h2 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--dark-white);
+      margin-bottom: 6px;
+    }
+
+    .section-header p {
+      color: var(--ash-muted);
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--ash-border);
+      border-radius: 16px;
+      padding: 26px;
+      backdrop-filter: blur(12px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s ease,
+                  background 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(228, 228, 233, 0.32);
+      background: var(--bg-card-hover);
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      color: var(--dark-white);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--ash-light);
+      font-size: 0.92rem;
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 99;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: #141418;
+      border: 1px solid rgba(37, 211, 102, 0.45);
+      color: var(--dark-white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65), 0 0 20px var(--whatsapp-glow);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-3px) scale(1.03);
+      background: #1b1b21;
+      border-color: var(--whatsapp);
+    }
+
+    .wa-icon {
+      width: 20px;
+      height: 20px;
+      fill: var(--whatsapp);
+      flex-shrink: 0;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--ash-border);
+      padding: 32px 0;
+      text-align: center;
+      color: var(--ash-muted);
+      font-size: 0.88rem;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">DIGI <span>LIMITED</span></a>
+      <a href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="nav-btn">Start a Project</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge"><span class="dot"></span> Available for Web, Bot & AI Projects</div>
+      <h1>Building Fast Websites, Smart Bots & Digital Systems.</h1>
+      <p>DIGI Limited helps businesses and founders launch sleek websites, automated 24/7 WhatsApp assistants, and custom AI-powered applications.</p>
+      <div class="cta-group">
+        <a href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20want%20to%20build%20a%20project%20with%20you." target="_blank" rel="noopener" class="btn-primary">
+          Chat on WhatsApp
+        </a>
+        <a href="#services" class="btn-secondary">Explore Services</a>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-header">
+        <h2>Core Services</h2>
+        <p>End-to-end digital engineering built for speed, reliability, and scale.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <span class="card-tag">01 / Web</span>
+          <h3>Website Creation & Management</h3>
+          <p>Responsive business websites, landing pages, and web portals engineered for fast load speeds and clean user experience.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">02 / Automation</span>
+          <h3>WhatsApp Bots</h3>
+          <p>24/7 automated WhatsApp systems for instant customer replies, lead capture, order handling, and business workflows.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">03 / Intelligence</span>
+          <h3>Smart AI Integrations</h3>
+          <p>Custom AI assistants and automated tools integrated directly into your business channels and daily operations.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">04 / Product</span>
+          <h3>App Design & Development</h3>
+          <p>Clean, modern mobile and web applications designed from concept to deployment with intuitive interfaces.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 DIGI Limited. All rights reserved. &bull; WhatsApp: +234 903 364 1117</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a class="whatsapp-float" href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20found%20your%20website%20and%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg class="wa-icon" viewBox="0 0 32 32"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.73.71 5.4 2.07 7.75L.38 31.62l8.08-2.12A15.44 15.44 0 0 0 16 31.5c8.56 0 15.5-6.94 15.5-15.5S24.56.5 16 .5zm0 28.38c-2.42 0-4.79-.65-6.86-1.88l-.49-.29-4.8 1.26 1.28-4.68-.32-.51A12.82 12.82 0 0 1 3.12 16C3.12 8.9 8.9 3.12 16 3.12S28.88 8.9 28.88 16 23.1 28.88 16 28.88zm7.06-9.63c-.39-.19-2.29-1.13-2.64-1.26-.36-.13-.62-.19-.88.19-.26.39-1 1.26-1.23 1.52-.23.26-.45.29-.84.1-.39-.19-1.64-.6-3.12-1.92-1.15-1.03-1.93-2.3-2.16-2.69-.23-.39-.02-.6.17-.79.18-.17.39-.45.58-.68.19-.23.26-.39.39-.65.13-.26.06-.48-.03-.68-.1-.19-.88-2.11-1.2-2.89-.32-.76-.64-.66-.88-.67h-.75c-.26 0-.68.1-1.03.48-.36.39-1.36 1.33-1.36 3.24s1.39 3.76 1.59 4.02c.19.26 2.74 4.18 6.64 5.86.93.4 1.65.64 2.21.82.93.3 1.78.26 2.45.16.75-.11 2.29-.94 2.61-1.84.32-.9.32-1.68.23-1.84-.1-.16-.36-.26-.75-.45z"/></svg>
+    <span>WhatsApp Us</span>
+  </a>
+
+</body>
+</html>
