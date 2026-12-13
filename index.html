@@ -140,20 +140,31 @@
     }
 
     .logo {
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      color: var(--dark-white);
+      font-size: 1.2rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
       text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      padding-left: 10px;
+      border-left: 2px solid #38bdf8;
+      background: linear-gradient(180deg, #ffffff 0%, #d8f2ff 55%, #7cc8ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .logo span {
-      color: var(--ash-muted);
-      font-weight: 500;
-      font-size: 0.9rem;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      background: linear-gradient(180deg, #67e8f9 0%, #2563eb 78%, #1d4ed8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
     .nav-btn {
@@ -381,9 +392,1327 @@
       from { opacity: 0; transform: translateY(18px); }
       to { opacity: 1; transform: translateY(0); }
     }
+  
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 16px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--dark-white);
+      text-decoration: none;
+      opacity: 0.88;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .card-link:hover {
+      opacity: 1;
+      transform: translateX(3px);
+    }
+    .about-statement {
+      max-width: 720px;
+      color: var(--ash-light);
+      font-size: 1.02rem;
+      line-height: 1.75;
+      margin-bottom: 36px;
+    }
+
+    .founders-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--ash-border);
+    }
+
+    .founder-item h3 {
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: var(--dark-white);
+      margin-bottom: 4px;
+    }
+
+    .founder-title {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--dark-white);
+      opacity: 0.85;
+      margin-bottom: 12px;
+    }
+
+    .founder-item p {
+      color: var(--ash-light);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+  
+    /* Compact Borderless Editorial + Founder Monograms */
+    .about-statement {
+      max-width: 640px;
+      color: var(--ash-light);
+      font-size: 0.92rem;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .founders-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .founder-item {
+      padding: 6px 0 6px 16px;
+      border-left: 2px solid rgba(228, 228, 233, 0.35);
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .founder-item:hover {
+      border-left-color: var(--dark-white);
+      transform: translateX(3px);
+    }
+
+    .founder-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .founder-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--bg-void);
+      background: linear-gradient(135deg, #ffffff 0%, #9b9ba6 100%);
+      flex-shrink: 0;
+    }
+
+    .founder-item h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--dark-white);
+      line-height: 1.25;
+      margin-bottom: 2px;
+    }
+
+    .founder-title {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ash-light);
+    }
+
+    .founder-item p {
+      color: var(--ash-light);
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }
+
+    .process-grid,
+  
+    /* Interactive FAQ Accordion */
+    .faq-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-entry {
+      border-bottom: 1px solid var(--ash-border);
+      padding-bottom: 10px;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 6px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--dark-white);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      transition: color 0.25s ease;
+    }
+
+    .faq-trigger:hover {
+      color: #ffffff;
+    }
+
+    .faq-icon {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--ash-muted);
+      transition: transform 0.28s ease, color 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-entry.open .faq-icon {
+      transform: rotate(45deg);
+      color: var(--dark-white);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .faq-entry.open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-panel-inner p {
+      padding: 4px 0 6px;
+      color: var(--ash-light);
+      font-size: 0.86rem;
+      line-height: 1.58;
+    }
+
+  
+    /* Premium Editorial How It Works */
+    #process {
+      position: relative;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .process-step {
+      position: relative;
+      padding: 18px 0 4px 18px;
+      border-left: 1px solid rgba(228, 228, 233, 0.22);
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .process-step:hover {
+      border-left-color: rgba(228, 228, 233, 0.75);
+      transform: translateX(3px);
+    }
+
+    .process-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 30px;
+      height: 22px;
+      padding: 0 7px;
+      border-radius: 999px;
+      background: rgba(228, 228, 233, 0.08);
+      border: 1px solid rgba(228, 228, 233, 0.16);
+      color: var(--dark-white);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .step-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+    }
+
+    .process-step h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--dark-white);
+      margin-bottom: 6px;
+      letter-spacing: -0.01em;
+    }
+
+    .process-step p {
+      color: var(--ash-light);
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 640px) {
+      #process {
+        padding-bottom: 104px;
+      }
+    }
+
+  
+    /* Bluish-Ash Brand + Snappy Motion + Fixated Bottom Bar + Subtle Light Reflection */
+    :root {
+      --blue-ash-bright: #dce6f2;
+      --blue-ash-mid: #9fb0c7;
+      --blue-ash-deep: #64768f;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: -16%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 130vw;
+      height: 55vh;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(206, 222, 242, 0.09) 0%, rgba(159, 176, 199, 0.035) 42%, transparent 74%),
+        linear-gradient(115deg, transparent 25%, rgba(220, 230, 242, 0.035) 49%, rgba(159, 176, 199, 0.015) 55%, transparent 75%);
+      animation: ambientLightShift 4.2s ease-in-out infinite alternate;
+    }
+
+    body > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes ambientLightShift {
+      0% {
+        opacity: 0.72;
+        transform: translateX(-52%) translateY(0px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(-48%) translateY(6px);
+      }
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(10, 12, 16, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(159, 176, 199, 0.14);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand-mark {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px 6px 4px;
+      text-decoration: none;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .brand-glow {
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      background: radial-gradient(circle at 30% 50%, rgba(159, 176, 199, 0.24), transparent 72%);
+      animation: briskHalo 1.6s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -130%;
+      width: 70%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(220, 230, 242, 0.42), transparent);
+      transform: skewX(-24deg);
+      animation: briskSweep 1.9s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+      pointer-events: none;
+    }
+
+    .brand-digi {
+      position: relative;
+      font-weight: 900;
+      font-size: 1.14rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #eef4fb 0%, #9fb0c7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 10px rgba(159, 176, 199, 0.28));
+    }
+
+    .brand-ltd {
+      position: relative;
+      font-weight: 800;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--blue-ash-bright);
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(159, 176, 199, 0.11);
+      border: 1px solid rgba(159, 176, 199, 0.28);
+    }
+
+    @keyframes briskHalo {
+      0% {
+        opacity: 0.45;
+        transform: scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1.04);
+      }
+    }
+
+    @keyframes briskSweep {
+      0% { left: -130%; }
+      70% { left: 155%; }
+      100% { left: 155%; }
+    }
+
+    /* Fixated Full-Width Bottom Navigation Bar */
+    .bottom-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      align-items: center;
+      padding: 7px 6px calc(7px + env(safe-area-inset-bottom, 0px));
+      background: rgba(11, 13, 17, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid rgba(159, 176, 199, 0.18);
+      box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(220, 230, 242, 0.08);
+    }
+
+    .bottom-dock a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      padding: 3px 2px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.16s ease, background 0.16s ease;
+    }
+
+    .bottom-dock a:hover,
+    .bottom-dock a:active {
+      background: rgba(159, 176, 199, 0.14);
+      transform: translateY(-1px);
+    }
+
+    .dock-icon {
+      font-size: 1.08rem;
+      font-weight: 900;
+      line-height: 1.05;
+      color: #ffffff;
+    }
+
+    .dock-title {
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+
+    /* Push floating WhatsApp button cleanly above the fixated bottom bar */
+    a[href*="wa.me"][style*="position: fixed"],
+    a[href*="wa.me"][style*="position:fixed"],
+    .whatsapp-float,
+    .wa-float {
+      bottom: 72px !important;
+    }
+
+    .section {
+      position: relative;
+      padding: 46px 0 54px;
+    }
+
+    .section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(159, 176, 199, 0.2), transparent);
+    }
+
+    footer {
+      padding-bottom: 132px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      body::before,
+      .brand-glow,
+      .brand-mark::after {
+        animation: none;
+      }
+    }
+
+  
+    /* Bluish-Ash Brand + Snappy Motion + Fixated Bottom Bar + Subtle Light Reflection */
+    :root {
+      --blue-ash-bright: #dce6f2;
+      --blue-ash-mid: #9fb0c7;
+      --blue-ash-deep: #64768f;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: -16%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 130vw;
+      height: 55vh;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(206, 222, 242, 0.09) 0%, rgba(159, 176, 199, 0.035) 42%, transparent 74%),
+        linear-gradient(115deg, transparent 25%, rgba(220, 230, 242, 0.035) 49%, rgba(159, 176, 199, 0.015) 55%, transparent 75%);
+      animation: ambientLightShift 4.2s ease-in-out infinite alternate;
+    }
+
+    body > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes ambientLightShift {
+      0% {
+        opacity: 0.72;
+        transform: translateX(-52%) translateY(0px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(-48%) translateY(6px);
+      }
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(10, 12, 16, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(159, 176, 199, 0.14);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand-mark {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px 6px 4px;
+      text-decoration: none;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .brand-glow {
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      background: radial-gradient(circle at 30% 50%, rgba(159, 176, 199, 0.24), transparent 72%);
+      animation: briskHalo 1.6s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -130%;
+      width: 70%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(220, 230, 242, 0.42), transparent);
+      transform: skewX(-24deg);
+      animation: briskSweep 1.9s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+      pointer-events: none;
+    }
+
+    .brand-digi {
+      position: relative;
+      font-weight: 900;
+      font-size: 1.14rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #eef4fb 0%, #9fb0c7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 10px rgba(159, 176, 199, 0.28));
+    }
+
+    .brand-ltd {
+      position: relative;
+      font-weight: 800;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--blue-ash-bright);
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(159, 176, 199, 0.11);
+      border: 1px solid rgba(159, 176, 199, 0.28);
+    }
+
+    @keyframes briskHalo {
+      0% {
+        opacity: 0.45;
+        transform: scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1.04);
+      }
+    }
+
+    @keyframes briskSweep {
+      0% { left: -130%; }
+      70% { left: 155%; }
+      100% { left: 155%; }
+    }
+
+    /* Fixated Full-Width Bottom Navigation Bar */
+    .bottom-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      align-items: center;
+      padding: 7px 6px calc(7px + env(safe-area-inset-bottom, 0px));
+      background: rgba(11, 13, 17, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid rgba(159, 176, 199, 0.18);
+      box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(220, 230, 242, 0.08);
+    }
+
+    .bottom-dock a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      padding: 3px 2px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.16s ease, background 0.16s ease;
+    }
+
+    .bottom-dock a:hover,
+    .bottom-dock a:active {
+      background: rgba(159, 176, 199, 0.14);
+      transform: translateY(-1px);
+    }
+
+    .dock-icon {
+      font-size: 1.08rem;
+      font-weight: 900;
+      line-height: 1.05;
+      color: #ffffff;
+    }
+
+    .dock-title {
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+
+    /* Push floating WhatsApp button cleanly above the fixated bottom bar */
+    a[href*="wa.me"][style*="position: fixed"],
+    a[href*="wa.me"][style*="position:fixed"],
+    .whatsapp-float,
+    .wa-float {
+      bottom: 72px !important;
+    }
+
+    .section {
+      position: relative;
+      padding: 46px 0 54px;
+    }
+
+    .section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(159, 176, 199, 0.2), transparent);
+    }
+
+    footer {
+      padding-bottom: 132px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      body::before,
+      .brand-glow,
+      .brand-mark::after {
+        animation: none;
+      }
+    }
+
+      .nav-btn-premium { display: inline-flex !important; align-items: center !important; gap: 7px !important; padding: 9px 16px !important; border-radius: 999px !important; font-size: 0.84rem !important; font-weight: 700 !important; letter-spacing: 0.01em !important; color: #090d14 !important; background: linear-gradient(135deg, #f3f7fc 0%, #c6d5e8 52%, #9ab0cc 100%) !important; border: 1px solid rgba(255,255,255,0.65) !important; box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 8px 22px rgba(159,176,199,0.26) !important; text-decoration: none !important; transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease !important; }
+    .nav-btn-premium:hover, .nav-btn-premium:active { transform: translateY(-1px) scale(1.02) !important; filter: brightness(1.05) !important; box-shadow: inset 0 1px 0 #ffffff, 0 12px 28px rgba(159,176,199,0.38) !important; }
+    .nav-btn-arrow { font-size: 0.92rem; font-weight: 900; line-height: 1; transition: transform 0.22s ease; }
+    .nav-btn-premium:hover .nav-btn-arrow { transform: translate(2px, -2px); }
+
+    /* Borderless Bluish-Ash Theme + Light Reflection + Refined Bottom Dock */
+    :root {
+      --bg-dark: #090c11;
+      --bg-elevated: rgba(148, 172, 204, 0.055);
+      --bg-elevated-hover: rgba(148, 172, 204, 0.11);
+      --dark-white: #e5edf7;
+      --ash-light: #a8b7cc;
+      --ash-muted: #6f7e94;
+      --ash-border: rgba(148, 172, 204, 0.12);
+    }
+
+    body {
+      background: radial-gradient(ellipse 90% 45% at 50% -4%, rgba(164, 194, 232, 0.13), transparent 70%),
+                  linear-gradient(180deg, #0a0e14 0%, #080b10 55%, #07090d 100%) !important;
+      color: var(--dark-white) !important;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle 420px at 80% 18%, rgba(125, 175, 235, 0.045), transparent 70%);
+      z-index: 0;
+    }
+
+    header, main, footer, .bottom-dock, .whatsapp-float {
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      background: rgba(9, 12, 18, 0.78) !important;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .hero::before {
+      background: radial-gradient(circle, rgba(148, 178, 218, 0.14) 0%, transparent 72%) !important;
+    }
+
+    .hero-badge {
+      background: rgba(148, 172, 204, 0.07) !important;
+      box-shadow: inset 0 1px 0 rgba(229, 237, 247, 0.12) !important;
+    }
+
+    .btn-secondary,
+    .card {
+      background: var(--bg-elevated) !important;
+      box-shadow: inset 0 1px 0 rgba(229, 237, 247, 0.08), 0 10px 26px rgba(0, 0, 0, 0.35) !important;
+    }
+
+    .btn-secondary:hover,
+    .card:hover {
+      background: var(--bg-elevated-hover) !important;
+      box-shadow: inset 0 1px 0 rgba(229, 237, 247, 0.16), 0 14px 32px rgba(0, 0, 0, 0.45) !important;
+    }
+
+    .section {
+      padding: 48px 0 !important;
+    }
+
+    .section-header h2 {
+      background: linear-gradient(180deg, #f2f6fc 0%, #9fb2cc 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .micro-meta {
+      margin-top: 10px;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      color: var(--ash-muted);
+    }
+
+    .micro-spec {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 0.69rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: rgba(168, 183, 204, 0.72);
+    }
+
+    /* Fixated bottom dock cleanly styled with bluish-ash lift */
+    .bottom-dock {
+      position: fixed !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      z-index: 95 !important;
+      background: rgba(10, 13, 20, 0.9) !important;
+      backdrop-filter: blur(18px) !important;
+      -webkit-backdrop-filter: blur(18px) !important;
+      border-top: none !important;
+      box-shadow: inset 0 1px 0 rgba(168, 183, 204, 0.16), 0 -10px 28px rgba(0, 0, 0, 0.65) !important;
+      padding: 8px 8px calc(8px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    .bottom-dock a {
+      background: transparent !important;
+      border: none !important;
+    }
+
+    .bottom-dock a:hover,
+    .bottom-dock a:active {
+      background: rgba(148, 172, 204, 0.12) !important;
+    }
+
+    .whatsapp-float,
+    .wa-only-icon {
+      position: fixed !important;
+      right: 16px !important;
+      bottom: 74px !important;
+      z-index: 96 !important;
+      border: none !important;
+    }
+
+    footer {
+      padding-bottom: 132px !important;
+    }
+
+    /* Slower Whole-Page Diagonal Light Sweep */
+    .digi-page-sweep {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 40;
+    }
+
+    .digi-page-sweep::before {
+      content: "";
+      position: absolute;
+      top: -35%;
+      left: -85%;
+      width: 52%;
+      height: 170%;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(159, 176, 199, 0.025) 35%,
+        rgba(227, 236, 247, 0.065) 50%,
+        rgba(125, 211, 252, 0.03) 65%,
+        transparent 100%
+      );
+      transform: skewX(-22deg);
+      animation: wholePageGlide 7.8s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    @keyframes wholePageGlide {
+      0% {
+        transform: translateX(0%) skewX(-22deg);
+      }
+      100% {
+        transform: translateX(360%) skewX(-22deg);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .digi-page-sweep::before {
+        animation: none;
+        display: none;
+      }
+    }
+
+    /* Picture Bubbles: Float -> Pop & Expand Open -> Settle Back Cycle */
+      margin: 22px auto 10px;
+      max-width: 420px;
+      position: relative;
+      z-index: 2;
+    }
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 10px 6px 6px;
+    }
+
+      cursor: pointer;
+      border: none;
+      padding: 0;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      overflow: hidden;
+      position: relative;
+      background: radial-gradient(circle at 30% 25%, rgba(227, 236, 247, 0.22), rgba(14, 20, 30, 0.92) 72%);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.22), 0 10px 22px rgba(0, 0, 0, 0.5);
+      transition:
+        width 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+        border-radius 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.48s ease;
+    }
+
+
+      width: 100%;
+      height: 100%;
+      display: block;
+      transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+      width: 104px;
+      height: 76px;
+      border-radius: 20px;
+      transform: translateY(-6px);
+      box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.45),
+        0 0 24px rgba(56, 189, 248, 0.28),
+        0 16px 32px rgba(0, 0, 0, 0.65);
+    }
+
+      transform: scale(1.04);
+    }
+
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(148, 172, 204, 0.055);
+      box-shadow: inset 0 1px 0 rgba(229, 237, 247, 0.08);
+      text-align: center;
+      transition: opacity 0.3s ease;
+    }
+
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: #e5edf7;
+    }
+
+      display: block;
+      margin-top: 2px;
+      font-size: 0.7rem;
+      color: #8fa2bd;
+    }
+
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 -5px; }
+    }
+
+    /* Real-Image Floating Bubbles: Slow Smooth Pop & Bigger Expansion */
+    .pic-bubble-wrap {
+      margin: 24px auto 12px;
+      max-width: 440px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .pic-bubble-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px 6px 8px;
+    }
+
+    .pic-bubble-item {
+      cursor: pointer;
+      border: none;
+      padding: 0;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+      background: #0d131c;
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.24),
+        0 10px 22px rgba(0, 0, 0, 0.52);
+      animation: picFloatGentle 5.6s ease-in-out infinite;
+      transition:
+        width 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+        border-radius 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .pic-bubble-item:nth-child(2) { animation-delay: 0.8s; }
+    .pic-bubble-item:nth-child(3) { animation-delay: 1.6s; }
+    .pic-bubble-item:nth-child(4) { animation-delay: 2.4s; }
+
+    .pic-bubble-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.84) saturate(1.08);
+      transition:
+        transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .pic-bubble-item.is-popped {
+      width: 128px;
+      height: 92px;
+      border-radius: 24px;
+      transform: translateY(-7px);
+      box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.45),
+        0 0 28px rgba(56, 189, 248, 0.25),
+        0 18px 36px rgba(0, 0, 0, 0.68);
+    }
+
+    .pic-bubble-item.is-popped img {
+      filter: brightness(1.06) saturate(1.18);
+      transform: scale(1.04);
+    }
+
+    .pic-bubble-open-note {
+      margin-top: 12px;
+      padding: 11px 16px;
+      border-radius: 16px;
+      background: rgba(148, 172, 204, 0.055);
+      box-shadow: inset 0 1px 0 rgba(229, 237, 247, 0.08);
+      text-align: center;
+      transition: opacity 0.45s ease;
+    }
+
+    .pic-bubble-title {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: #e5edf7;
+    }
+
+    .pic-bubble-sub {
+      display: block;
+      margin-top: 3px;
+      font-size: 0.72rem;
+      color: #93a7c2;
+    }
+
+    @keyframes picFloatGentle {
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 -6px; }
+    }
+
+    /* Boot Splash Intro — Choreographed Emblem & Wordmark Reveal */
+    .digi-boot-intro {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background:
+        radial-gradient(circle at 50% 45%, rgba(159, 176, 199, 0.13), transparent 58%),
+        #090b0f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      overflow: hidden;
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .digi-boot-intro.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(1.02);
+      pointer-events: none;
+    }
+
+    .digi-boot-horizon {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: min(540px, 88vw);
+      height: 1px;
+      transform: translate(-50%, -50%) scaleX(0);
+      background: linear-gradient(90deg, transparent, rgba(159, 176, 199, 0.25), rgba(227, 236, 247, 0.85), rgba(159, 176, 199, 0.25), transparent);
+      box-shadow: 0 0 18px rgba(159, 176, 199, 0.45);
+      animation: bootHorizonSweep 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      pointer-events: none;
+    }
+
+    .digi-boot-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 380px;
+      width: 100%;
+    }
+
+    .digi-boot-emblem {
+      position: relative;
+      width: 78px;
+      height: 78px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+      opacity: 0;
+      transform: scale(0.78);
+      animation: bootEmblemLock 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
+    }
+
+    .digi-boot-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 22px;
+      border: 1px solid rgba(159, 176, 199, 0.28);
+      background: linear-gradient(145deg, rgba(159, 176, 199, 0.1), rgba(9, 11, 15, 0.7));
+      box-shadow:
+        0 0 32px rgba(159, 176, 199, 0.18),
+        inset 0 0 18px rgba(227, 236, 247, 0.08);
+    }
+
+    .digi-boot-bracket {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-color: #e3ecf7;
+      border-style: solid;
+      opacity: 0;
+    }
+    .digi-boot-bracket.tl { top: -5px; left: -5px; border-width: 2px 0 0 2px; border-top-left-radius: 5px; animation: bootBracketTL 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards; }
+    .digi-boot-bracket.tr { top: -5px; right: -5px; border-width: 2px 2px 0 0; border-top-right-radius: 5px; animation: bootBracketTR 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards; }
+    .digi-boot-bracket.bl { bottom: -5px; left: -5px; border-width: 0 0 2px 2px; border-bottom-left-radius: 5px; animation: bootBracketBL 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards; }
+    .digi-boot-bracket.br { bottom: -5px; right: -5px; border-width: 0 2px 2px 0; border-bottom-right-radius: 5px; animation: bootBracketBR 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards; }
+
+    .digi-boot-mark {
+      width: 38px;
+      height: 38px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .digi-boot-mark path {
+      fill: none;
+      stroke: #e3ecf7;
+      stroke-width: 3.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 140;
+      stroke-dashoffset: 140;
+      filter: drop-shadow(0 0 8px rgba(227, 236, 247, 0.45));
+      animation: bootDrawMark 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.38s forwards;
+    }
+
+    .digi-boot-wordmark-wrap {
+      overflow: hidden;
+      padding: 4px 8px;
+    }
+
+    .digi-boot-title {
+      position: relative;
+      font-size: clamp(1.7rem, 6vw, 2.3rem);
+      font-weight: 800;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: #e3ecf7;
+      line-height: 1.15;
+      opacity: 0;
+      transform: translateY(105%);
+      background: linear-gradient(110deg, #9fb0c7 15%, #ffffff 48%, #9fb0c7 82%);
+      background-size: 220% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation:
+        bootWordReveal 0.82s cubic-bezier(0.16, 1, 0.3, 1) 0.88s forwards,
+        bootShimmer 1.3s ease 1.35s forwards;
+    }
+
+    .digi-boot-sub {
+      margin-top: 10px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #9fb0c7;
+      opacity: 0;
+      transform: translateY(8px);
+      animation: bootSubFade 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.35s forwards;
+    }
+
+    .digi-boot-line {
+      margin-top: 18px;
+      width: 120px;
+      height: 1.5px;
+      background: rgba(159, 176, 199, 0.16);
+      border-radius: 999px;
+      overflow: hidden;
+      opacity: 0;
+      animation: bootSubFade 0.45s ease 1.3s forwards;
+    }
+
+    .digi-boot-line-fill {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, #e3ecf7, transparent);
+      transform: translateX(-100%);
+      animation: bootLineGlide 1.1s cubic-bezier(0.22, 1, 0.36, 1) 1.35s forwards;
+    }
+
+    .digi-boot-skip {
+      position: absolute;
+      bottom: 28px;
+      right: 24px;
+      background: rgba(159, 176, 199, 0.08);
+      border: 1px solid rgba(159, 176, 199, 0.2);
+      color: #9fb0c7;
+      font-size: 0.75rem;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    @keyframes bootHorizonSweep {
+      0% { transform: translate(-50%, -50%) scaleX(0); opacity: 0; }
+      35% { transform: translate(-50%, -50%) scaleX(1); opacity: 1; }
+      100% { transform: translate(-50%, -50%) scaleX(1.15); opacity: 0; }
+    }
+
+    @keyframes bootEmblemLock {
+      0% { opacity: 0; transform: scale(0.76) rotate(-8deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+
+    @keyframes bootBracketTL {
+      from { opacity: 0; transform: translate(-8px, -8px); }
+      to { opacity: 1; transform: translate(0, 0); }
+    }
+    @keyframes bootBracketTR {
+      from { opacity: 0; transform: translate(8px, -8px); }
+      to { opacity: 1; transform: translate(0, 0); }
+    }
+    @keyframes bootBracketBL {
+      from { opacity: 0; transform: translate(-8px, 8px); }
+      to { opacity: 1; transform: translate(0, 0); }
+    }
+    @keyframes bootBracketBR {
+      from { opacity: 0; transform: translate(8px, 8px); }
+      to { opacity: 1; transform: translate(0, 0); }
+    }
+
+    @keyframes bootDrawMark {
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes bootWordReveal {
+      0% { opacity: 0; transform: translateY(105%); letter-spacing: 0.34em; }
+      100% { opacity: 1; transform: translateY(0); letter-spacing: 0.16em; }
+    }
+
+    @keyframes bootShimmer {
+      0% { background-position: 180% 0; }
+      100% { background-position: -40% 0; }
+    }
+
+    @keyframes bootSubFade {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes bootLineGlide {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    a, button, .faq-trigger, .whatsapp-float, .digi-boot-skip {
+      -webkit-tap-highlight-color: transparent;
+    }
   </style>
 </head>
 <body>
+  <div id="digiBootIntro" class="digi-boot-intro" role="dialog" aria-label="DIGI Limited intro">
+    <div class="digi-boot-horizon" aria-hidden="true"></div>
+    <div class="digi-boot-stage">
+      <div class="digi-boot-emblem" aria-hidden="true">
+        <div class="digi-boot-ring"></div>
+        <span class="digi-boot-bracket tl"></span>
+        <span class="digi-boot-bracket tr"></span>
+        <span class="digi-boot-bracket bl"></span>
+        <span class="digi-boot-bracket br"></span>
+        <svg class="digi-boot-mark" viewBox="0 0 40 40">
+          <path d="M11 8 H20 C27.5 8 32 13 32 20 C32 27 27.5 32 20 32 H11 Z M17 14 V26" />
+        </svg>
+      </div>
+      <div class="digi-boot-wordmark-wrap">
+        <div class="digi-boot-title">DIGI LIMITED</div>
+      </div>
+      <div class="digi-boot-sub">WEB &bull; BOTS &bull; AI</div>
+      <div class="digi-boot-line"><div class="digi-boot-line-fill"></div></div>
+    </div>
+    <button type="button" id="digiBootSkip" class="digi-boot-skip">Skip</button>
+  </div>
+    </div>
+    <button type="button" id="digiBootSkip" class="digi-boot-skip">Skip</button>
+  </div>
 
   <div class="ambient-bg">
     <div class="orb orb-1"></div>
@@ -394,8 +1723,12 @@
 
   <header>
     <div class="container nav">
-      <a href="#" class="logo">DIGI <span>LIMITED</span></a>
-      <a href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="nav-btn">Start a Project</a>
+      <a href="#" class="logo brand-mark" aria-label="DIGI Limited Home">
+        <span class="brand-glow" aria-hidden="true"></span>
+        <span class="brand-digi">DIGI</span>
+        <span class="brand-ltd">LIMITED</span>
+      </a>
+      <a href="start-project.html" class="nav-btn nav-btn-premium"><span>Start a Project</span><span class="nav-btn-arrow" aria-hidden="true">↗</span></a>
     </div>
   </header>
 
@@ -404,6 +1737,27 @@
       <div class="badge"><span class="dot"></span> Available for Web, Bot & AI Projects</div>
       <h1>Building Fast Websites, Smart Bots & Digital Systems.</h1>
       <p>DIGI Limited helps businesses and founders launch sleek websites, automated 24/7 WhatsApp assistants, and custom AI-powered applications.</p>
+      <p class="micro-meta">remote studio &middot; fast turnaround &middot; clean architecture</p>
+      <div class="pic-bubble-wrap" id="picBubbleCycle">
+        <div class="pic-bubble-row">
+          <button type="button" class="pic-bubble-item is-popped" data-title="Responsive Web Architecture" data-sub="Sleek websites, fast load speeds & clean structure." aria-label="Responsive Web Architecture">
+            <img src="assets/bubble-web.jpg" alt="Responsive web layout preview">
+          </button>
+          <button type="button" class="pic-bubble-item" data-title="24/7 WhatsApp Automation" data-sub="Instant replies, lead capture & smooth order flows." aria-label="24/7 WhatsApp Automation">
+            <img src="assets/bubble-bot.jpg" alt="Automated messaging workflow preview">
+          </button>
+          <button type="button" class="pic-bubble-item" data-title="Smart AI Integrations" data-sub="Custom assistants & intelligent tools for daily scale." aria-label="Smart AI Integrations">
+            <img src="assets/bubble-ai.jpg" alt="AI intelligence visual preview">
+          </button>
+          <button type="button" class="pic-bubble-item" data-title="Cloud Systems & Portals" data-sub="Reliable deployments, portals & digital products." aria-label="Cloud Systems & Portals">
+            <img src="assets/bubble-cloud.jpg" alt="Cloud deployment visual preview">
+          </button>
+        </div>
+        <div class="pic-bubble-open-note" id="picBubbleNote">
+          <span class="pic-bubble-title" id="picBubbleTitle">Responsive Web Architecture</span>
+          <span class="pic-bubble-sub" id="picBubbleSub">Sleek websites, fast load speeds &amp; clean structure.</span>
+        </div>
+      </div>
       <div class="cta-group">
         <a href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20want%20to%20build%20a%20project%20with%20you." target="_blank" rel="noopener" class="btn-primary">
           Chat on WhatsApp
@@ -422,21 +1776,197 @@
           <span class="card-tag">01 / Web</span>
           <h3>Website Creation & Management</h3>
           <p>Responsive business websites, landing pages, and web portals engineered for fast load speeds and clean user experience.</p>
+          <span class="micro-spec">responsive &middot; seo-ready &middot; fast load</span>
         </div>
         <div class="card">
           <span class="card-tag">02 / Automation</span>
           <h3>WhatsApp Bots</h3>
           <p>24/7 automated WhatsApp systems for instant customer replies, lead capture, order handling, and business workflows.</p>
+          <span class="micro-spec">24/7 replies &middot; automated flows</span>
         </div>
         <div class="card">
           <span class="card-tag">03 / Intelligence</span>
           <h3>Smart AI Integrations</h3>
           <p>Custom AI assistants and automated tools integrated directly into your business channels and daily operations.</p>
+          <span class="micro-spec">custom prompts &middot; smart routing</span>
         </div>
         <div class="card">
           <span class="card-tag">04 / Product</span>
           <h3>App Design & Development</h3>
           <p>Clean, modern mobile and web applications designed from concept to deployment with intuitive interfaces.</p>
+          <span class="micro-spec">web &amp; mobile &middot; clean ui</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Selected Builds</h2>
+        <p>Examples of web platforms, automation systems, and smart assistants we engineer.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <span class="card-tag">01 / Automation</span>
+          <h3>AI WhatsApp Assistant</h3>
+          <p>Automated customer support and interactive workflows powered by modern AI models with fast response handling.</p>
+          <a href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20want%20an%20AI%20WhatsApp%20bot%20like%20your%20Selected%20Builds%20showcase." target="_blank" rel="noopener" class="card-link">Request Similar Bot &rarr;</a>
+        </div>
+        <div class="card">
+          <span class="card-tag">02 / Web Portal</span>
+          <h3>DIGI.Academy Platform</h3>
+          <p>Structured digital learning portal with student registration, result lookup, and streamlined administrative workflows.</p>
+          <a href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20would%20like%20a%20custom%20web%20portal%20built." target="_blank" rel="noopener" class="card-link">Request Similar Portal &rarr;</a>
+        </div>
+        <div class="card">
+          <span class="card-tag">03 / AI Web App</span>
+          <h3>Smart AI Web Tools</h3>
+          <p>Browser-based AI utilities for text generation and creative visual workflows built for responsive performance.</p>
+          <a href="https://wa.me/2349033641117?text=Hello%20DIGI%20Limited%2C%20I%20want%20to%20build%20a%20custom%20AI%20web%20app." target="_blank" rel="noopener" class="card-link">Request Similar App &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-header">
+        <h2>About &amp; Leadership</h2>
+        <p>The people behind DIGI Limited.</p>
+      </div>
+      <p class="about-statement">
+        DIGI Limited is a digital-first technology agency focused on building fast web platforms, intelligent WhatsApp automation, and scalable software tools that help modern businesses operate 24/7 without friction.
+      </p>
+      <div class="founders-grid">
+        <div class="founder-item">
+          <div class="founder-head">
+            <span class="founder-badge" aria-hidden="true">AK</span>
+            <div>
+              <h3>Atenaga Kareen</h3>
+              <span class="founder-title"><strong>Co-Founder</strong></span>
+            </div>
+          </div>
+          <p>Oversees software architecture, full-stack web engineering, AI system integration, and technical product execution across client deployments.</p>
+        </div>
+        <div class="founder-item">
+          <div class="founder-head">
+            <span class="founder-badge" aria-hidden="true">DA</span>
+            <div>
+              <h3>David Amdii</h3>
+              <span class="founder-title"><strong>Co-Founder</strong></span>
+            </div>
+          </div>
+          <p>Directs company strategy, client partnerships, training operations, and growth initiatives across DIGI Limited and DIGI.Academy.</p>
+        </div>
+      </div>
+    </section>
+    <section id="process" class="section">
+      <div class="section-header">
+        <h2>How It Works</h2>
+        <p>From initial idea to live deployment in three focused steps.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="process-top">
+            <span class="step-badge">01</span>
+            <span class="step-label">Discovery</span>
+          </div>
+          <h3>Share Your Goal</h3>
+          <p>Message us on WhatsApp with what you need—a website, bot, or AI tool—and we align quickly on scope and pricing.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="process-top">
+            <span class="step-badge">02</span>
+            <span class="step-label">Execution</span>
+          </div>
+          <h3>Rapid Build &amp; Preview</h3>
+          <p>We engineer your solution fast and share a live preview link so you can test the experience on mobile and desktop.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="process-top">
+            <span class="step-badge">03</span>
+            <span class="step-label">Deployment</span>
+          </div>
+          <h3>Launch &amp; Support</h3>
+          <p>Once approved, we deploy live 24/7 and stay available for refinements, scaling, and ongoing technical support.</p>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="section">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+        <p>Tap any question to view the answer.</p>
+      </div>
+      <div class="faq-accordion">
+        <div class="faq-entry">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>1. How fast can my website or bot go live?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p>Most landing pages, business sites, and standard WhatsApp bots are built and previewed within 2 to 5 days, depending on custom features.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-entry">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>2. Do you work with clients outside your location?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p>Yes. DIGI Limited operates 100% online and works smoothly with founders, schools, and businesses anywhere via WhatsApp and live preview links.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-entry">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>3. What kind of WhatsApp bots and AI tools do you build?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p>We build 24/7 automated customer-reply bots, lead and order capture assistants, and custom AI-powered web tools tailored to your workflow.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-entry">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>4. Can you upgrade or manage an existing website?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p>Yes. We handle layout upgrades, speed and search indexing improvements, custom domain setup, and AI or bot integration on existing sites.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-entry">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>5. How do pricing and project timelines work?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p>Pricing depends on scope and complexity. Once you share your requirements on WhatsApp, we give a clear quote and delivery schedule before work begins.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-entry">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>6. How do we start a project with DIGI Limited?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p>Tap any WhatsApp button on this page to send a quick message with what you want built, and we will guide you from preview to launch.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -454,5 +1984,72 @@
     <span>WhatsApp Us</span>
   </a>
 
+
+  <script>
+    document.querySelectorAll(".faq-trigger").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var entry = btn.closest(".faq-entry");
+        var isOpen = entry.classList.toggle("open");
+        btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      });
+    });
+  </script>
+  <nav class="bottom-dock" aria-label="Quick Section Navigation">
+    <a href="#services" aria-label="Services">
+      <span class="dock-icon" aria-hidden="true">≡</span>
+      <span class="dock-title">Services</span>
+    </a>
+    <a href="#projects" aria-label="Builds">
+      <span class="dock-icon" aria-hidden="true">▣</span>
+      <span class="dock-title">Builds</span>
+    </a>
+    <a href="#about" aria-label="Founders">
+      <span class="dock-icon" aria-hidden="true">❖</span>
+      <span class="dock-title">Founders</span>
+    </a>
+    <a href="#process" aria-label="Process">
+      <span class="dock-icon" aria-hidden="true">➔</span>
+      <span class="dock-title">Process</span>
+    </a>
+    <a href="#faq" aria-label="FAQ">
+      <span class="dock-icon" aria-hidden="true">?</span>
+      <span class="dock-title">FAQ</span>
+    </a>
+  </nav>
+  <div class="digi-page-sweep" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll("#picBubbleCycle .pic-bubble-item"));
+      var titleEl = document.getElementById("picBubbleTitle");
+      var subEl = document.getElementById("picBubbleSub");
+      if (!items.length) return;
+      var idx = 0;
+      function openBubble(i) {
+        idx = (i + items.length) % items.length;
+        items.forEach(function (el, k) { el.classList.toggle("is-popped", k === idx); });
+        if (titleEl) titleEl.textContent = items[idx].getAttribute("data-title") || "";
+        if (subEl) subEl.textContent = items[idx].getAttribute("data-sub") || "";
+      }
+      items.forEach(function (el, k) {
+        el.addEventListener("click", function () { openBubble(k); });
+      });
+      setInterval(function () { openBubble(idx + 1); }, 3400);
+    })();
+  </script>
+  <script>
+    (function () {
+      var intro = document.getElementById("digiBootIntro");
+      var skipBtn = document.getElementById("digiBootSkip");
+      if (!intro) return;
+      function closeIntro() {
+        intro.classList.add("is-hidden");
+        setTimeout(function () {
+          if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
+        }, 620);
+      }
+      if (skipBtn) skipBtn.addEventListener("click", closeIntro);
+      setTimeout(closeIntro, 2450);
+    })();
+  </script>
 </body>
 </html>
