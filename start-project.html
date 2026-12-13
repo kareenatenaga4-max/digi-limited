@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Start a Project — DIGI Limited</title>
+  <meta name="description" content="Scope and launch your website, automated WhatsApp bot, or custom AI system with DIGI Limited." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111115'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f4f6' font-family='system-ui,sans-serif' font-size='24' font-weight='800'%3EDIGI%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg-void: #090b0f;
+      --bg-lift: rgba(159, 176, 199, 0.055);
+      --bg-lift-strong: rgba(159, 176, 199, 0.12);
+      --blue-ash-bright: #e3ecf7;
+      --blue-ash-mid: #9fb0c7;
+      --ash-light: #b6becb;
+      --ash-muted: #7c8594;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg-void);
+      color: var(--blue-ash-bright);
+      min-height: 100vh;
+      line-height: 1.58;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: -18%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 135vw;
+      height: 58vh;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(206, 222, 242, 0.11) 0%, rgba(159, 176, 199, 0.04) 44%, transparent 74%),
+        linear-gradient(115deg, transparent 25%, rgba(220, 230, 242, 0.032) 49%, transparent 75%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 22px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(9, 11, 15, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 66px;
+    }
+
+    .digi-logo-lockup {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 4px 10px 4px 2px;
+      text-decoration: none;
+      overflow: hidden;
+    }
+
+    .digi-logo-sheen {
+      position: absolute;
+      top: 0;
+      left: -135%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(125, 211, 252, 0.36), rgba(255, 255, 255, 0.25), transparent);
+      transform: skewX(-22deg);
+      animation: logoQuickSweep 1.85s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      pointer-events: none;
+    }
+
+    @keyframes logoQuickSweep {
+      0% { left: -135%; }
+      68% { left: 155%; }
+      100% { left: 155%; }
+    }
+
+    .digi-wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 0.98;
+    }
+
+    .digi-top {
+      font-size: 0.98rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      background: linear-gradient(180deg, #ffffff 0%, #c8d8ec 65%, #7fb3e8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .digi-bottom {
+      font-size: 0.86rem;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      background: linear-gradient(180deg, #7dd3fc 0%, #3b82f6 55%, #1d4ed8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--blue-ash-bright);
+      text-decoration: none;
+      background: var(--bg-lift);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .back-link:hover {
+      background: var(--bg-lift-strong);
+      transform: translateX(-2px);
+    }
+
+    main {
+      padding: 38px 0 76px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue-ash-mid);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 12px #38bdf8;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 5vw, 2.3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+      background: linear-gradient(180deg, #ffffff 0%, #b5c4d8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lead {
+      color: var(--ash-light);
+      font-size: 0.94rem;
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .highlight-item {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--bg-lift);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .highlight-item strong {
+      display: block;
+      font-size: 0.92rem;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+
+    .highlight-item span {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--ash-muted);
+    }
+
+    .brief-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--blue-ash-mid);
+      margin-bottom: 10px;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .chip {
+      cursor: pointer;
+      padding: 9px 15px;
+      border: none;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ash-light);
+      background: var(--bg-lift);
+      transition: all 0.18s ease;
+      user-select: none;
+    }
+
+    .chip:hover {
+      background: var(--bg-lift-strong);
+      color: #ffffff;
+    }
+
+    .chip.active {
+      color: #090d14;
+      font-weight: 700;
+      background: linear-gradient(135deg, #f3f7fc 0%, #b9cae0 100%);
+      box-shadow: 0 6px 18px rgba(159, 176, 199, 0.28);
+    }
+
+    .input-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border: none;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: #ffffff;
+      background: var(--bg-lift);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      outline: none;
+      transition: background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input[type="text"]:focus,
+    textarea:focus {
+      background: var(--bg-lift-strong);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 0 0 2px rgba(125, 211, 252, 0.35);
+    }
+
+    textarea {
+      min-height: 112px;
+      resize: vertical;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .submit-btn {
+      flex: 1 1 220px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border: none;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: #090d14;
+      background: linear-gradient(135deg, #ffffff 0%, #c6d5e8 55%, #96acc9 100%);
+      box-shadow: inset 0 1px 0 #ffffff, 0 10px 26px rgba(159, 176, 199, 0.32);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: inset 0 1px 0 #ffffff, 0 14px 32px rgba(159, 176, 199, 0.44);
+    }
+
+    .copy-btn {
+      flex: 0 1 auto;
+      cursor: pointer;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--blue-ash-bright);
+      background: var(--bg-lift);
+      transition: background 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--bg-lift-strong);
+    }
+
+    .direct-meta {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--ash-muted);
+    }
+
+    @media (max-width: 580px) {
+      .highlights {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .input-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="digi-logo-lockup" aria-label="Digi Limited Home">
+        <span class="digi-logo-sheen" aria-hidden="true"></span>
+        <svg viewBox="0 0 84 64" width="38" height="29" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="digiGradMain" x1="18" y1="4" x2="78" y2="60" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#48d1ff"/>
+              <stop offset="45%" stop-color="#1d78ff"/>
+              <stop offset="100%" stop-color="#0b359c"/>
+            </linearGradient>
+            <linearGradient id="digiGradHi" x1="24" y1="6" x2="68" y2="34" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#b8f0ff"/>
+              <stop offset="100%" stop-color="#2c8aff"/>
+            </linearGradient>
+          </defs>
+          <rect x="14" y="15" width="7" height="7" rx="1" fill="#38bdf8"/>
+          <rect x="6" y="23" width="7" height="7" rx="1" fill="#0ea5e9"/>
+          <rect x="14" y="23" width="7" height="7" rx="1" fill="#60a5fa"/>
+          <rect x="22" y="23" width="7" height="7" rx="1" fill="#93c5fd"/>
+          <rect x="6" y="31" width="7" height="7" rx="1" fill="#2563eb"/>
+          <rect x="14" y="31" width="7" height="7" rx="1" fill="#1d4ed8"/>
+          <rect x="22" y="31" width="7" height="7" rx="1" fill="#3b82f6"/>
+          <rect x="14" y="39" width="7" height="7" rx="1" fill="#1e40af"/>
+          <rect x="6" y="47" width="7" height="7" rx="1" fill="#2563eb"/>
+          <path d="M29 6H49.5C65.5 6 77 16.8 77 32C77 47.2 65.5 58 49.5 58H29V45.5H48.5C57.5 45.5 63.5 40.2 63.5 32C63.5 23.8 57.5 18.5 48.5 18.5H29V6Z" fill="url(#digiGradMain)"/>
+          <path d="M29 6H49.5C59 6 67 10.2 71.8 17.2L60.2 22.8C57.5 19.8 53.5 18.5 48.5 18.5H29V6Z" fill="url(#digiGradHi)"/>
+          <rect x="81.5" y="5" width="2" height="54" rx="1" fill="#38bdf8"/>
+        </svg>
+        <span class="digi-wordmark">
+          <span class="digi-top">Digi</span>
+          <span class="digi-bottom">Limited</span>
+        </span>
+      </a>
+      <a href="index.html" class="back-link">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="eyebrow">
+      <span class="eyebrow-dot" aria-hidden="true"></span>
+      <span>Project Onboarding &amp; Scope</span>
+    </div>
+    <h1>Initiate Your Build with DIGI Limited.</h1>
+    <p class="lead">Select what you want engineered, share your timeline and goals, and get a tailored quote and live preview plan directly from our co-founders.</p>
+
+    <div class="highlights">
+      <div class="highlight-item">
+        <strong>2–5 Days Delivery</strong>
+        <span>Rapid build &amp; live preview link</span>
+      </div>
+      <div class="highlight-item">
+        <strong>100% Online Studio</strong>
+        <span>Seamless remote execution worldwide</span>
+      </div>
+      <div class="highlight-item">
+        <strong>24/7 Cloud Uptime</strong>
+        <span>Built for speed, SEO &amp; reliability</span>
+      </div>
+    </div>
+
+    <form class="brief-flow" id="projectBriefForm">
+      <div>
+        <span class="field-label">1. What are we building?</span>
+        <div class="chip-grid" data-group="service">
+          <button type="button" class="chip active" data-value="Business / Brand Website">Business Website</button>
+          <button type="button" class="chip" data-value="24/7 WhatsApp Automation Bot">WhatsApp Bot</button>
+          <button type="button" class="chip" data-value="Custom AI Tool / Assistant">Custom AI System</button>
+          <button type="button" class="chip" data-value="Web Portal / Mobile App">Portal / Mobile App</button>
+          <button type="button" class="chip" data-value="Website Upgrade & SEO">Upgrade &amp; SEO</button>
+        </div>
+      </div>
+
+      <div>
+        <span class="field-label">2. Target Timeline</span>
+        <div class="chip-grid" data-group="timeline">
+          <button type="button" class="chip active" data-value="Urgent (2–4 Days)">Urgent (2–4 Days)</button>
+          <button type="button" class="chip" data-value="Standard (1–2 Weeks)">Standard (1–2 Weeks)</button>
+          <button type="button" class="chip" data-value="Flexible / Planning">Flexible</button>
+        </div>
+      </div>
+
+      <div>
+        <span class="field-label">3. Your Details &amp; Project Vision</span>
+        <div class="input-row">
+          <input type="text" id="clientName" placeholder="Your Name or Brand" required />
+          <input type="text" id="clientBudget" placeholder="Estimated Budget (Optional)" />
+        </div>
+        <textarea id="clientNotes" placeholder="Describe the key features, pages, or automation workflow you want..." required></textarea>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="submit-btn">Send Brief &amp; Get Quote &rarr;</button>
+        <button type="button" class="copy-btn" id="copyBriefBtn">Copy Brief</button>
+      </div>
+
+      <div class="direct-meta">
+        <span>Led by Atenaga Kareen &amp; David Amdii</span>
+        <span style="font-variant-numeric: tabular-nums; color: var(--blue-ash-bright); font-weight: 700;">Session window: <strong id="responseCountdown" style="color: #38bdf8;">02:00:00</strong></span>
+      </div>
+    </form>
+  </main>
+
+  <script>
+    document.querySelectorAll(".chip-grid").forEach(function (group) {
+      group.addEventListener("click", function (e) {
+        var chip = e.target.closest(".chip");
+        if (!chip) return;
+        group.querySelectorAll(".chip").forEach(function (c) { c.classList.remove("active"); });
+        chip.classList.add("active");
+      });
+    });
+
+    function buildBriefText() {
+      var service = document.querySelector('[data-group="service"] .chip.active').dataset.value;
+      var timeline = document.querySelector('[data-group="timeline"] .chip.active').dataset.value;
+      var name = document.getElementById("clientName").value.trim() || "Prospective Client";
+      var budget = document.getElementById("clientBudget").value.trim() || "To be discussed";
+      var notes = document.getElementById("clientNotes").value.trim() || "Looking to discuss scope.";
+
+      return (
+        "Hello DIGI Limited, I'd like to start a project:\n\n" +
+        "• Client / Brand: " + name + "\n" +
+        "• Service: " + service + "\n" +
+        "• Timeline: " + timeline + "\n" +
+        "• Budget: " + budget + "\n" +
+        "• Project Brief: " + notes
+      );
+    }
+
+    document.getElementById("projectBriefForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var msg = encodeURIComponent(buildBriefText());
+      window.open("https://wa.me/2349033641117?text=" + msg, "_blank", "noopener");
+    });
+
+    document.getElementById("copyBriefBtn").addEventListener("click", function () {
+      var btn = this;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(buildBriefText()).then(function () {
+          btn.textContent = "Copied!";
+          setTimeout(function () { btn.textContent = "Copy Brief"; }, 1800);
+        });
+      }
+    });
+  </script>
+  <script>
+    (function () {
+      var remaining = 2 * 60 * 60;
+      var display = document.getElementById("responseCountdown");
+      if (!display) return;
+      var timer = setInterval(function () {
+        remaining -= 1;
+        if (remaining <= 0) {
+          clearInterval(timer);
+          display.textContent = "00:00:00";
+          window.location.href = "index.html";
+          return;
+        }
+        var hrs = String(Math.floor(remaining / 3600)).padStart(2, "0");
+        var mins = String(Math.floor((remaining % 3600) / 60)).padStart(2, "0");
+        var secs = String(remaining % 60).padStart(2, "0");
+        display.textContent = hrs + ":" + mins + ":" + secs;
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>
